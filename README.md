@@ -12,5 +12,5 @@
 ---
 
 #### 🦇 Social networks
-* **Organizations:** DARK MOON PROJECT — [TG: @DMP_meo](https://t.me/DMP_meo)
+* **Organizations:** DARK MOON PROJECT — TG: [@DMP_meo](https://t.me/DMP_meo)
 * **Personal TG:** [@sserfrer](https://t.me/sserfrer)
