@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="moon.gif" width="100%" />
+</p>
+
 ### ✦ Wwasaap!! ✦
 
 > `; INT ; BYF ;` **TT / BINT: OK** `;` **W2C / Ask: OK** `;` **F2I / F2A: OK** `;`
