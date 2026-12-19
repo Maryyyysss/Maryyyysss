@@ -1,16 +1,16 @@
-## Hi there 👋
+### ✦ Wwasaap!! ✦
 
-<!--
-**Maryyyysss/Maryyyysss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> `; INT ; BYF ;` **TT / BINT: OK** `;` **W2C / Ask: OK** `;` **F2I / F2A: OK** `;`
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🌑 About
+* **Name:** Mary / Lucya
+* **Pronouns:** she / her
+* **Birthday:** 14.02
+
+---
+
+#### 🦇 Social networks
+* **Organizations:** DARK MOON PROJECT — [TG: @DMP_meo](https://t.me/DMP_meo)
+* **Personal TG:** [@sserfrer](https://t.me/sserfrer)
